@@ -1,0 +1,898 @@
+{
+	"canvas_config": {
+		"background": null,
+		"height": 1920,
+		"ratio": "original",
+		"width": 1440
+	},
+	"color_space": 0,
+	"config": {
+		"adjust_max_index": 1,
+		"attachment_info": [],
+		"combination_max_index": 1,
+		"export_range": null,
+		"extract_audio_last_index": 1,
+		"lyrics_recognition_id": "",
+		"lyrics_sync": true,
+		"lyrics_taskinfo": [],
+		"maintrack_adsorb": true,
+		"material_save_mode": 0,
+		"multi_language_current": "none",
+		"multi_language_list": [],
+		"multi_language_main": "none",
+		"multi_language_mode": "none",
+		"original_sound_last_index": 1,
+		"record_audio_last_index": 1,
+		"sticker_max_index": 1,
+		"subtitle_keywords_config": null,
+		"subtitle_recognition_id": "",
+		"subtitle_sync": true,
+		"subtitle_taskinfo": [],
+		"system_font_list": [],
+		"video_mute": false,
+		"zoom_info_params": null
+	},
+	"cover": null,
+	"create_time": 1753672120142,
+	"duration": 10000000,
+	"extra_info": null,
+	"fps": 30,
+	"free_render_index_mode_on": false,
+	"group_container": null,
+	"id": "465055D4-C8E4-4650-809B-083148FA9C1B",
+	"is_drop_frame_timecode": false,
+	"keyframe_graph_list": [],
+	"keyframes": {
+		"adjusts": [],
+		"audios": [],
+		"effects": [],
+		"filters": [],
+		"handwrites": [],
+		"stickers": [],
+		"texts": [],
+		"videos": []
+	},
+	"last_modified_platform": {
+		"app_id": 359289,
+		"app_source": "cc",
+		"app_version": "6.7.0",
+		"device_id": "6f32f0ef8350383cc2136ddcfe0df588",
+		"hard_disk_id": "d77baffddbd27dff914a95148e1e5d8b",
+		"mac_address": "3d17548e52d5f3b2b0376fafb1096f65",
+		"os": "windows",
+		"os_version": "10.0.19045"
+	},
+	"lyrics_effects": [],
+	"materials": {
+		"ai_translates": [],
+		"audio_balances": [],
+		"audio_effects": [],
+		"audio_fades": [],
+		"audio_track_indexes": [],
+		"audios": [],
+		"beats": [],
+		"canvases": [
+			{
+				"album_image": "",
+				"blur": 0,
+				"color": "",
+				"id": "37540CD9-9A04-4968-966F-29A36FA257AB",
+				"image": "",
+				"image_id": "",
+				"image_name": "",
+				"source_platform": 0,
+				"team_id": "",
+				"type": "canvas_color"
+			},
+			{
+				"album_image": "",
+				"blur": 0,
+				"color": "",
+				"id": "7687711D-6FA5-405d-9AE3-CF5A4A04494C",
+				"image": "",
+				"image_id": "",
+				"image_name": "",
+				"source_platform": 0,
+				"team_id": "",
+				"type": "canvas_color"
+			}
+		],
+		"chromas": [],
+		"color_curves": [],
+		"common_mask": [],
+		"digital_humans": [],
+		"drafts": [],
+		"effects": [],
+		"flowers": [],
+		"green_screens": [],
+		"handwrites": [],
+		"hsl": [],
+		"images": [],
+		"log_color_wheels": [],
+		"loudnesses": [],
+		"manual_beautys": [],
+		"manual_deformations": [],
+		"material_animations": [
+			{
+				"animations": [],
+				"id": "DE4A5879-CE5D-4ed9-978C-389E88C95A07",
+				"multi_language_current": "none",
+				"type": "sticker_animation"
+			},
+			{
+				"animations": [],
+				"id": "FDCDFC56-A9ED-4132-A2AD-08957273243E",
+				"multi_language_current": "none",
+				"type": "sticker_animation"
+			}
+		],
+		"material_colors": [],
+		"multi_language_refs": [],
+		"placeholder_infos": [
+			{
+				"error_path": "",
+				"error_text": "",
+				"id": "3A13C2DE-DF1E-480b-8078-1E1E8459E12A",
+				"meta_type": "none",
+				"res_path": "",
+				"res_text": "",
+				"type": "placeholder_info"
+			},
+			{
+				"error_path": "",
+				"error_text": "",
+				"id": "A95B1EF9-649F-406c-BEA4-86170070EA41",
+				"meta_type": "none",
+				"res_path": "",
+				"res_text": "",
+				"type": "placeholder_info"
+			}
+		],
+		"placeholders": [],
+		"plugin_effects": [],
+		"primary_color_wheels": [],
+		"realtime_denoises": [],
+		"shapes": [],
+		"smart_crops": [],
+		"smart_relights": [],
+		"sound_channel_mappings": [
+			{
+				"audio_channel_mapping": 0,
+				"id": "6108EBAD-BB47-4569-BE40-C9E2546ACFFB",
+				"is_config_open": false,
+				"type": ""
+			},
+			{
+				"audio_channel_mapping": 0,
+				"id": "12D68D3E-511F-4c4c-8281-6595F0F61DB7",
+				"is_config_open": false,
+				"type": ""
+			}
+		],
+		"speeds": [
+			{
+				"curve_speed": null,
+				"id": "FA958C4E-E719-4ec8-AAD0-85ED47FA02FB",
+				"mode": 0,
+				"speed": 1,
+				"type": "speed"
+			},
+			{
+				"curve_speed": null,
+				"id": "794F804B-D380-438c-83FB-A0C716E9125C",
+				"mode": 0,
+				"speed": 1,
+				"type": "speed"
+			}
+		],
+		"stickers": [],
+		"tail_leaders": [],
+		"text_templates": [],
+		"texts": [],
+		"time_marks": [],
+		"transitions": [
+			{
+				"category_id": "25835",
+				"category_name": "Đang thịnh hành",
+				"duration": 466666,
+				"effect_id": "7384056244421530113",
+				"id": "D30C61B2-77F9-47ad-B436-EFF5E5F38712",
+				"is_overlap": true,
+				"name": "Làm mờ hình vuông 2",
+				"path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7384056244421530113/301fe868bf7b1549d6d07af9405beb4a",
+				"platform": "all",
+				"request_id": "20250326081816B0BCFE94CD4414B9642E",
+				"resource_id": "7384056244421530113",
+				"source_platform": 1,
+				"third_resource_id": "7384056244421530113",
+				"type": "transition"
+			}
+		],
+		"video_effects": [
+			{
+				"adjust_params": [
+					{
+						"default_value": 1,
+						"name": "effects_adjust_range",
+						"value": 1
+					},
+					{
+						"default_value": 1,
+						"name": "effects_adjust_rotate",
+						"value": 1
+					},
+					{
+						"default_value": 0.3333333333,
+						"name": "effects_adjust_speed",
+						"value": 0.3333333333
+					}
+				],
+				"algorithm_artifact_path": "",
+				"apply_target_type": 2,
+				"apply_time_range": null,
+				"category_id": "27296",
+				"category_name": "Đang thịnh hành",
+				"common_keyframes": [],
+				"covering_relation_change": 0,
+				"disable_effect_faces": [],
+				"effect_id": "7399467327726587141",
+				"effect_mask": [],
+				"enable_mask": true,
+				"formula_id": "",
+				"id": "1E8809F9-9D67-4007-9645-113F51D752B8",
+				"item_effect_type": 0,
+				"name": "Lắc lư",
+				"path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399467327726587141/2b806738c3a5e3126a2013cebc2c4913",
+				"platform": "all",
+				"render_index": 0,
+				"request_id": "20250326081840BAF4C832F66D08BA0105",
+				"resource_id": "7399467327726587141",
+				"source_platform": 1,
+				"time_range": null,
+				"track_render_index": 0,
+				"type": "video_effect",
+				"value": 1,
+				"version": ""
+			},
+			{
+				"adjust_params": [
+					{
+						"default_value": 0.333333333,
+						"name": "effects_adjust_speed",
+						"value": 0.333333333
+					},
+					{
+						"default_value": 0.35,
+						"name": "effects_adjust_size",
+						"value": 0.35
+					},
+					{
+						"default_value": 0.45,
+						"name": "effects_adjust_intensity",
+						"value": 0.45
+					},
+					{
+						"default_value": 0.7,
+						"name": "effects_adjust_blur",
+						"value": 0.7
+					},
+					{
+						"default_value": 0.4,
+						"name": "effects_adjust_sharpen",
+						"value": 0.4
+					},
+					{
+						"default_value": 0.4,
+						"name": "effects_adjust_luminance",
+						"value": 0.4
+					}
+				],
+				"algorithm_artifact_path": "",
+				"apply_target_type": 2,
+				"apply_time_range": null,
+				"category_id": "27296",
+				"category_name": "Đang thịnh hành",
+				"common_keyframes": [],
+				"covering_relation_change": 0,
+				"disable_effect_faces": [],
+				"effect_id": "7395465413527899398",
+				"effect_mask": [],
+				"enable_mask": true,
+				"formula_id": "",
+				"id": "C5ACC597-1E7D-46b9-9C9E-C86F66FA07EF",
+				"item_effect_type": 0,
+				"name": "Lật Zoom",
+				"path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7395465413527899398/fd70d11eb7a16891bd6f7c848455da9c",
+				"platform": "all",
+				"render_index": 0,
+				"request_id": "20250326081840BAF4C832F66D08BA0105",
+				"resource_id": "7395465413527899398",
+				"source_platform": 1,
+				"time_range": null,
+				"track_render_index": 0,
+				"type": "video_effect",
+				"value": 1,
+				"version": ""
+			}
+		],
+		"video_trackings": [],
+		"videos": [
+			{
+				"aigc_history_id": "",
+				"aigc_item_id": "",
+				"aigc_type": "none",
+				"audio_fade": null,
+				"beauty_body_preset_id": "",
+				"beauty_face_preset_infos": [],
+				"cartoon_path": "",
+				"category_id": "",
+				"category_name": "local",
+				"check_flag": 62978047,
+				"crop": {
+					"lower_left_x": 0,
+					"lower_left_y": 1,
+					"lower_right_x": 1,
+					"lower_right_y": 1,
+					"upper_left_x": 0,
+					"upper_left_y": 0,
+					"upper_right_x": 1,
+					"upper_right_y": 0
+				},
+				"crop_ratio": "free",
+				"crop_scale": 1,
+				"duration": 10800000000,
+				"extra_type_option": 0,
+				"formula_id": "",
+				"freeze": null,
+				"has_audio": false,
+				"has_sound_separated": false,
+				"height": 1024,
+				"id": "79D05B70-6E80-4fa5-9798-8D7696CB6278",
+				"intensifies_audio_path": "",
+				"intensifies_path": "",
+				"is_ai_generate_content": false,
+				"is_copyright": false,
+				"is_text_edit_overdub": false,
+				"is_unified_beauty_mode": false,
+				"live_photo_cover_path": "",
+				"live_photo_timestamp": -1,
+				"local_id": "",
+				"local_material_from": "",
+				"local_material_id": "",
+				"material_id": "",
+				"material_name": "1.png",
+				"material_url": "",
+				"matting": {
+					"custom_matting_id": "",
+					"enable_matting_stroke": false,
+					"expansion": 0,
+					"feather": 0,
+					"flag": 0,
+					"has_use_quick_brush": false,
+					"has_use_quick_eraser": false,
+					"interactiveTime": [],
+					"path": "",
+					"reverse": false,
+					"strokes": []
+				},
+				"media_path": "",
+				"multi_camera_info": null,
+				"object_locked": null,
+				"origin_material_id": "",
+				"path": "C:/Users/Admin/Desktop/Gaixinh/1.png",
+				"picture_from": "none",
+				"picture_set_category_id": "",
+				"picture_set_category_name": "",
+				"request_id": "",
+				"reverse_intensifies_path": "",
+				"reverse_path": "",
+				"smart_match_info": null,
+				"smart_motion": null,
+				"source": 0,
+				"source_platform": 0,
+				"stable": {
+					"matrix_path": "",
+					"stable_level": 0,
+					"time_range": {
+						"duration": 0,
+						"start": 0
+					}
+				},
+				"team_id": "",
+				"type": "photo",
+				"video_algorithm": {
+					"ai_background_configs": [],
+					"ai_expression_driven": null,
+					"ai_motion_driven": null,
+					"aigc_generate": null,
+					"algorithms": [],
+					"complement_frame_config": null,
+					"deflicker": null,
+					"gameplay_configs": [],
+					"motion_blur_config": null,
+					"mouth_shape_driver": null,
+					"noise_reduction": null,
+					"path": "",
+					"quality_enhance": null,
+					"smart_complement_frame": null,
+					"super_resolution": null,
+					"time_range": null
+				},
+				"width": 768
+			},
+			{
+				"aigc_history_id": "",
+				"aigc_item_id": "",
+				"aigc_type": "none",
+				"audio_fade": null,
+				"beauty_body_preset_id": "",
+				"beauty_face_preset_infos": [],
+				"cartoon_path": "",
+				"category_id": "",
+				"category_name": "local",
+				"check_flag": 62978047,
+				"crop": {
+					"lower_left_x": 0,
+					"lower_left_y": 1,
+					"lower_right_x": 1,
+					"lower_right_y": 1,
+					"upper_left_x": 0,
+					"upper_left_y": 0,
+					"upper_right_x": 1,
+					"upper_right_y": 0
+				},
+				"crop_ratio": "free",
+				"crop_scale": 1,
+				"duration": 10800000000,
+				"extra_type_option": 0,
+				"formula_id": "",
+				"freeze": null,
+				"has_audio": false,
+				"has_sound_separated": false,
+				"height": 1024,
+				"id": "BAFBB98B-005C-46b4-BA1E-495F214541F5",
+				"intensifies_audio_path": "",
+				"intensifies_path": "",
+				"is_ai_generate_content": false,
+				"is_copyright": false,
+				"is_text_edit_overdub": false,
+				"is_unified_beauty_mode": false,
+				"live_photo_cover_path": "",
+				"live_photo_timestamp": -1,
+				"local_id": "",
+				"local_material_from": "",
+				"local_material_id": "",
+				"material_id": "",
+				"material_name": "2.png",
+				"material_url": "",
+				"matting": {
+					"custom_matting_id": "",
+					"enable_matting_stroke": false,
+					"expansion": 0,
+					"feather": 0,
+					"flag": 0,
+					"has_use_quick_brush": false,
+					"has_use_quick_eraser": false,
+					"interactiveTime": [],
+					"path": "",
+					"reverse": false,
+					"strokes": []
+				},
+				"media_path": "",
+				"multi_camera_info": null,
+				"object_locked": null,
+				"origin_material_id": "",
+				"path": "C:/Users/Admin/Desktop/Gaixinh/2.png",
+				"picture_from": "none",
+				"picture_set_category_id": "",
+				"picture_set_category_name": "",
+				"request_id": "",
+				"reverse_intensifies_path": "",
+				"reverse_path": "",
+				"smart_match_info": null,
+				"smart_motion": null,
+				"source": 0,
+				"source_platform": 0,
+				"stable": {
+					"matrix_path": "",
+					"stable_level": 0,
+					"time_range": {
+						"duration": 0,
+						"start": 0
+					}
+				},
+				"team_id": "",
+				"type": "photo",
+				"video_algorithm": {
+					"ai_background_configs": [],
+					"ai_expression_driven": null,
+					"ai_motion_driven": null,
+					"aigc_generate": null,
+					"algorithms": [],
+					"complement_frame_config": null,
+					"deflicker": null,
+					"gameplay_configs": [],
+					"motion_blur_config": null,
+					"mouth_shape_driver": null,
+					"noise_reduction": null,
+					"path": "",
+					"quality_enhance": null,
+					"smart_complement_frame": null,
+					"super_resolution": null,
+					"time_range": null
+				},
+				"width": 768
+			}
+		],
+		"vocal_beautifys": [],
+		"vocal_separations": [
+			{
+				"choice": 0,
+				"id": "431F59AE-0E30-4da2-840B-7816D619769E",
+				"production_path": "",
+				"removed_sounds": [],
+				"time_range": null,
+				"type": "vocal_separation"
+			},
+			{
+				"choice": 0,
+				"id": "0B0213A5-4C98-4405-A170-84C913714969",
+				"production_path": "",
+				"removed_sounds": [],
+				"time_range": null,
+				"type": "vocal_separation"
+			}
+		]
+	},
+	"mutable_config": null,
+	"name": "",
+	"new_version": "140.0.0",
+	"path": "",
+	"platform": {
+		"app_id": 359289,
+		"app_source": "cc",
+		"app_version": "6.7.0",
+		"device_id": "6f32f0ef8350383cc2136ddcfe0df588",
+		"hard_disk_id": "d77baffddbd27dff914a95148e1e5d8b",
+		"mac_address": "3d17548e52d5f3b2b0376fafb1096f65",
+		"os": "windows",
+		"os_version": "10.0.19045"
+	},
+	"relationships": [],
+	"render_index_track_mode_on": true,
+	"retouch_cover": null,
+	"source": "default",
+	"static_cover_image_path": "",
+	"time_marks": null,
+	"tracks": [
+		{
+			"attribute": 0,
+			"flag": 0,
+			"id": "8BAF37EE-F35D-46ea-A173-7500C0E8A454",
+			"is_default_name": true,
+			"name": "",
+			"segments": [
+				{
+					"caption_info": null,
+					"cartoon": false,
+					"clip": {
+						"alpha": 1,
+						"flip": {
+							"horizontal": false,
+							"vertical": false
+						},
+						"rotation": 0,
+						"scale": {
+							"x": 1,
+							"y": 1
+						},
+						"transform": {
+							"x": 0,
+							"y": 0
+						}
+					},
+					"color_correct_alg_result": "",
+					"common_keyframes": [],
+					"desc": "",
+					"digital_human_template_group_id": "",
+					"enable_adjust": true,
+					"enable_adjust_mask": false,
+					"enable_color_correct_adjust": false,
+					"enable_color_curves": true,
+					"enable_color_match_adjust": false,
+					"enable_color_wheels": true,
+					"enable_hsl": false,
+					"enable_lut": true,
+					"enable_smart_color_adjust": false,
+					"enable_video_mask": true,
+					"extra_material_refs": [
+						"FA958C4E-E719-4ec8-AAD0-85ED47FA02FB",
+						"3A13C2DE-DF1E-480b-8078-1E1E8459E12A",
+						"D30C61B2-77F9-47ad-B436-EFF5E5F38712",
+						"37540CD9-9A04-4968-966F-29A36FA257AB",
+						"DE4A5879-CE5D-4ed9-978C-389E88C95A07",
+						"6108EBAD-BB47-4569-BE40-C9E2546ACFFB",
+						"431F59AE-0E30-4da2-840B-7816D619769E"
+					],
+					"group_id": "",
+					"hdr_settings": {
+						"intensity": 1,
+						"mode": 1,
+						"nits": 1000
+					},
+					"id": "4978E8AC-1622-4602-ABEA-C3406DC74CC6",
+					"intensifies_audio": false,
+					"is_loop": false,
+					"is_placeholder": false,
+					"is_tone_modify": false,
+					"keyframe_refs": [],
+					"last_nonzero_volume": 1,
+					"lyric_keyframes": null,
+					"material_id": "79D05B70-6E80-4fa5-9798-8D7696CB6278",
+					"raw_segment_id": "",
+					"render_index": 0,
+					"render_timerange": {
+						"duration": 0,
+						"start": 0
+					},
+					"responsive_layout": {
+						"enable": false,
+						"horizontal_pos_layout": 0,
+						"size_layout": 0,
+						"target_follow": "",
+						"vertical_pos_layout": 0
+					},
+					"reverse": false,
+					"source_timerange": {
+						"duration": 5000000,
+						"start": 0
+					},
+					"speed": 1,
+					"state": 0,
+					"target_timerange": {
+						"duration": 5000000,
+						"start": 0
+					},
+					"template_id": "",
+					"template_scene": "default",
+					"track_attribute": 0,
+					"track_render_index": 0,
+					"uniform_scale": {
+						"on": true,
+						"value": 1
+					},
+					"visible": true,
+					"volume": 1
+				},
+				{
+					"caption_info": null,
+					"cartoon": false,
+					"clip": {
+						"alpha": 1,
+						"flip": {
+							"horizontal": false,
+							"vertical": false
+						},
+						"rotation": 0,
+						"scale": {
+							"x": 1,
+							"y": 1
+						},
+						"transform": {
+							"x": 0,
+							"y": 0
+						}
+					},
+					"color_correct_alg_result": "",
+					"common_keyframes": [],
+					"desc": "",
+					"digital_human_template_group_id": "",
+					"enable_adjust": true,
+					"enable_adjust_mask": false,
+					"enable_color_correct_adjust": false,
+					"enable_color_curves": true,
+					"enable_color_match_adjust": false,
+					"enable_color_wheels": true,
+					"enable_hsl": false,
+					"enable_lut": true,
+					"enable_smart_color_adjust": false,
+					"enable_video_mask": true,
+					"extra_material_refs": [
+						"794F804B-D380-438c-83FB-A0C716E9125C",
+						"A95B1EF9-649F-406c-BEA4-86170070EA41",
+						"7687711D-6FA5-405d-9AE3-CF5A4A04494C",
+						"FDCDFC56-A9ED-4132-A2AD-08957273243E",
+						"12D68D3E-511F-4c4c-8281-6595F0F61DB7",
+						"0B0213A5-4C98-4405-A170-84C913714969"
+					],
+					"group_id": "",
+					"hdr_settings": {
+						"intensity": 1,
+						"mode": 1,
+						"nits": 1000
+					},
+					"id": "A758BB46-BAC4-4543-8099-1325DBEDC9B6",
+					"intensifies_audio": false,
+					"is_loop": false,
+					"is_placeholder": false,
+					"is_tone_modify": false,
+					"keyframe_refs": [],
+					"last_nonzero_volume": 1,
+					"lyric_keyframes": null,
+					"material_id": "BAFBB98B-005C-46b4-BA1E-495F214541F5",
+					"raw_segment_id": "",
+					"render_index": 0,
+					"render_timerange": {
+						"duration": 0,
+						"start": 0
+					},
+					"responsive_layout": {
+						"enable": false,
+						"horizontal_pos_layout": 0,
+						"size_layout": 0,
+						"target_follow": "",
+						"vertical_pos_layout": 0
+					},
+					"reverse": false,
+					"source_timerange": {
+						"duration": 5000000,
+						"start": 0
+					},
+					"speed": 1,
+					"state": 0,
+					"target_timerange": {
+						"duration": 5000000,
+						"start": 5000000
+					},
+					"template_id": "",
+					"template_scene": "default",
+					"track_attribute": 0,
+					"track_render_index": 0,
+					"uniform_scale": {
+						"on": true,
+						"value": 1
+					},
+					"visible": true,
+					"volume": 1
+				}
+			],
+			"type": "video"
+		},
+		{
+			"attribute": 0,
+			"flag": 0,
+			"id": "EEBD029C-C23D-4269-A279-B1BA196AB843",
+			"is_default_name": true,
+			"name": "",
+			"segments": [
+				{
+					"caption_info": null,
+					"cartoon": false,
+					"clip": null,
+					"color_correct_alg_result": "",
+					"common_keyframes": [],
+					"desc": "",
+					"digital_human_template_group_id": "",
+					"enable_adjust": false,
+					"enable_adjust_mask": false,
+					"enable_color_correct_adjust": false,
+					"enable_color_curves": true,
+					"enable_color_match_adjust": false,
+					"enable_color_wheels": true,
+					"enable_hsl": false,
+					"enable_lut": false,
+					"enable_smart_color_adjust": false,
+					"enable_video_mask": true,
+					"extra_material_refs": [],
+					"group_id": "",
+					"hdr_settings": null,
+					"id": "1463D0D8-9E41-4264-A7DB-3D943031904B",
+					"intensifies_audio": false,
+					"is_loop": false,
+					"is_placeholder": false,
+					"is_tone_modify": false,
+					"keyframe_refs": [],
+					"last_nonzero_volume": 1,
+					"lyric_keyframes": null,
+					"material_id": "1E8809F9-9D67-4007-9645-113F51D752B8",
+					"raw_segment_id": "",
+					"render_index": 11001,
+					"render_timerange": {
+						"duration": 0,
+						"start": 0
+					},
+					"responsive_layout": {
+						"enable": false,
+						"horizontal_pos_layout": 0,
+						"size_layout": 0,
+						"target_follow": "",
+						"vertical_pos_layout": 0
+					},
+					"reverse": false,
+					"source_timerange": null,
+					"speed": 1,
+					"state": 0,
+					"target_timerange": {
+						"duration": 3000000,
+						"start": 0
+					},
+					"template_id": "",
+					"template_scene": "default",
+					"track_attribute": 0,
+					"track_render_index": 1,
+					"uniform_scale": null,
+					"visible": true,
+					"volume": 1
+				},
+				{
+					"caption_info": null,
+					"cartoon": false,
+					"clip": null,
+					"color_correct_alg_result": "",
+					"common_keyframes": [],
+					"desc": "",
+					"digital_human_template_group_id": "",
+					"enable_adjust": false,
+					"enable_adjust_mask": false,
+					"enable_color_correct_adjust": false,
+					"enable_color_curves": true,
+					"enable_color_match_adjust": false,
+					"enable_color_wheels": true,
+					"enable_hsl": false,
+					"enable_lut": false,
+					"enable_smart_color_adjust": false,
+					"enable_video_mask": true,
+					"extra_material_refs": [],
+					"group_id": "",
+					"hdr_settings": null,
+					"id": "792529F4-4BE9-42a9-8DD1-40798727A24D",
+					"intensifies_audio": false,
+					"is_loop": false,
+					"is_placeholder": false,
+					"is_tone_modify": false,
+					"keyframe_refs": [],
+					"last_nonzero_volume": 1,
+					"lyric_keyframes": null,
+					"material_id": "C5ACC597-1E7D-46b9-9C9E-C86F66FA07EF",
+					"raw_segment_id": "",
+					"render_index": 11000,
+					"render_timerange": {
+						"duration": 0,
+						"start": 0
+					},
+					"responsive_layout": {
+						"enable": false,
+						"horizontal_pos_layout": 0,
+						"size_layout": 0,
+						"target_follow": "",
+						"vertical_pos_layout": 0
+					},
+					"reverse": false,
+					"source_timerange": null,
+					"speed": 1,
+					"state": 0,
+					"target_timerange": {
+						"duration": 3000000,
+						"start": 5066666
+					},
+					"template_id": "",
+					"template_scene": "default",
+					"track_attribute": 0,
+					"track_render_index": 1,
+					"uniform_scale": null,
+					"visible": true,
+					"volume": 1
+				}
+			],
+			"type": "effect"
+		}
+	],
+	"uneven_animation_template_info": {
+		"composition": "",
+		"content": "",
+		"order": "",
+		"sub_template_info_list": []
+	},
+	"update_time": 1753699615218,
+	"version": 360000
+}

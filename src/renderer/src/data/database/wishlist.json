@@ -1,0 +1,611 @@
+[
+  {
+    "id": 1,
+    "name": "effect",
+    "effect": [
+      {
+        "name": "Bong bóng thu phóng",
+        "effect_id": "7399467609609080069",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399467609609080069/78b4842f3061f447864093db1352dc29"
+      },
+      {
+        "name": "Lắc",
+        "effect_id": "7399470393884527877",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399470393884527877/d11532bfbfbd6f9af59026c2c42f2570"
+      },
+      {
+        "name": "Ngôi sao nhỏ",
+        "effect_id": "7399467222843919622",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399467222843919622/9f35060cd9e36abab8c5ebb80d8efbf6"
+      },
+      {
+        "name": "Loé",
+        "effect_id": "7399470564022291717",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399470564022291717/e92f5749fec01ea61ad9d6747d808f82"
+      },
+      {
+        "name": "Rung",
+        "effect_id": "7395474293095763206",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7395474293095763206/5fd07aa6f1051732b710181c578cc2ce"
+      },
+      {
+        "name": "Mờ",
+        "effect_id": "7399464929830423813",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399464929830423813/2db7bf49d9349e308ef0f46c39b14abf"
+      }
+    ],
+    "transition": [],
+    "animationIn": [
+      {
+        "type": "in",
+        "anim_adjust_params": null,
+        "category_id": "",
+        "category_name": "In",
+        "duration": 500000,
+        "id": "7221443319530787330",
+        "material_type": "video",
+        "name": "Nếp gấp",
+        "panel": "video",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7221443319530787330/727e2d4e66fb0fd66cbd7cae910b5e68",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "7221443319530787330",
+        "source_platform": 1,
+        "start": 0,
+        "third_resource_id": "7221443319530787330"
+      },
+      {
+        "type": "in",
+        "anim_adjust_params": null,
+        "category_id": "",
+        "category_name": "In",
+        "duration": 500000,
+        "id": "7519692247810477329",
+        "material_type": "video",
+        "name": "Chớp sáng vặn vẹo",
+        "panel": "video",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7519692247810477329/a204bcc795d4e61729f2a4f60b2c89ac",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "7519692247810477329",
+        "source_platform": 1,
+        "start": 0,
+        "third_resource_id": "7519692247810477329"
+      }
+    ],
+    "animationOut": [
+      {
+        "type": "out",
+        "anim_adjust_params": null,
+        "category_id": "",
+        "category_name": "Out",
+        "duration": 500000,
+        "id": "7294461821170225666",
+        "material_type": "video",
+        "name": "Hố đen",
+        "panel": "video",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7294461821170225666/18f0daae1bf0b7bb2fbdec2d4a3dbdcd",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "7294461821170225666",
+        "source_platform": 1,
+        "start": 4500000,
+        "third_resource_id": "7294461821170225666"
+      },
+      {
+        "type": "out",
+        "anim_adjust_params": null,
+        "category_id": "",
+        "category_name": "Out",
+        "duration": 500000,
+        "id": "7446716461738889745",
+        "material_type": "video",
+        "name": "Tia sáng diệu kỳ 2",
+        "panel": "video",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7446716461738889745/ff56bdebbd3863db982d845635b3c42e",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "7446716461738889745",
+        "source_platform": 1,
+        "start": 4500000,
+        "third_resource_id": "7446716461738889745"
+      }
+    ],
+    "animationCombo": [
+      {
+        "type": "group",
+        "anim_adjust_params": null,
+        "category_id": "",
+        "category_name": "Combo",
+        "duration": 5000000,
+        "id": "6779083172429697544",
+        "material_type": "video",
+        "name": "Thu phóng 2",
+        "panel": "video",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/6779083172429697544/60cdf52561e071069e0a3fdcb5b704c7",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "6779083172429697544",
+        "source_platform": 1,
+        "start": 0,
+        "third_resource_id": "6779083172429697544"
+      },
+      {
+        "type": "group",
+        "anim_adjust_params": null,
+        "category_id": "",
+        "category_name": "Combo",
+        "duration": 5000000,
+        "id": "7173924533798179330",
+        "material_type": "video",
+        "name": "Lắc năng động i",
+        "panel": "video",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7173924533798179330/ee69b1799dd7cd937d343b224a8d7fbc",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "7173924533798179330",
+        "source_platform": 1,
+        "start": 0,
+        "third_resource_id": "7173924533798179330"
+      }
+    ]
+  },
+  {
+    "name": "a-out hh",
+    "effect": [
+      {
+        "name": "HDR 4K",
+        "effect_id": "7399467795173477638",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399467795173477638/a3e3c15a34932caa71817181da4ade34"
+      },
+      {
+        "name": "Điểm siêu lớn",
+        "effect_id": "7395468542847618309",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7395468542847618309/8f525928d0c73912e59702928d728ef2"
+      },
+      {
+        "name": "Tiêu điểm",
+        "effect_id": "7399465915508739334",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399465915508739334/e63d8ad3b34d6c71e0656ae77313b458"
+      },
+      {
+        "name": "Lắc",
+        "effect_id": "7399470393884527877",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399470393884527877/d11532bfbfbd6f9af59026c2c42f2570"
+      },
+      {
+        "name": "Mất màu",
+        "effect_id": "7488764988757167421",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7488764988757167421/64a4a0a23261a275ef378a61af196e93"
+      },
+      {
+        "name": "Ngôi sao nhỏ",
+        "effect_id": "7399467222843919622",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399467222843919622/9f35060cd9e36abab8c5ebb80d8efbf6"
+      },
+      {
+        "name": "Loé",
+        "effect_id": "7399470564022291717",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399470564022291717/e92f5749fec01ea61ad9d6747d808f82"
+      },
+      {
+        "name": "Rung",
+        "effect_id": "7395474293095763206",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7395474293095763206/5fd07aa6f1051732b710181c578cc2ce"
+      },
+      {
+        "name": "Mờ",
+        "effect_id": "7399464929830423813",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399464929830423813/2db7bf49d9349e308ef0f46c39b14abf"
+      }
+    ],
+    "transition": [
+      {
+        "name": "BLUR",
+        "effect_id": "7317281163750412801",
+        "is_overlap": false,
+        "duration": 500000,
+        "category_id": "",
+        "category_name": "",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7317281163750412801/aa2ce5c9b13a62881d04f9c23aa30678",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "7317281163750412801",
+        "source_platform": 1
+      },
+      {
+        "name": "Chói loà 1",
+        "effect_id": "6726707814028284423",
+        "is_overlap": false,
+        "duration": 500000,
+        "category_id": "",
+        "category_name": "",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/6726707814028284423/a3fd6266c293496fd9480884a93fb90e",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "6726707814028284423",
+        "source_platform": 1
+      },
+      {
+        "name": "BLUR Zoom ra",
+        "effect_id": "7298273321471185410",
+        "is_overlap": false,
+        "duration": 500000,
+        "category_id": "",
+        "category_name": "",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7298273321471185410/742e708ac73c3a335a41133684c488ed",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "7298273321471185410",
+        "source_platform": 1
+      },
+      {
+        "name": "Cháy góc",
+        "effect_id": "7494169851242630453",
+        "is_overlap": false,
+        "duration": 500000,
+        "category_id": "",
+        "category_name": "",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7494169851242630453/5d53edfae3f55ed91e9b581d76d06d14",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "7494169851242630453",
+        "source_platform": 1
+      },
+      {
+        "name": "Sóng cuộn",
+        "effect_id": "6858191497280360973",
+        "is_overlap": false,
+        "duration": 500000,
+        "category_id": "",
+        "category_name": "",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/6858191497280360973/cf9bac91349a227a6155eca9d94a8af8",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "6858191497280360973",
+        "source_platform": 1
+      },
+      {
+        "name": "Tiếng vút",
+        "effect_id": "6724239584663704071",
+        "is_overlap": false,
+        "duration": 500000,
+        "category_id": "",
+        "category_name": "",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/6724239584663704071/06cc8d49c558d57e21207f68a6a7dbc0",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "6724239584663704071",
+        "source_platform": 1
+      }
+    ],
+    "animationIn": [
+      {
+        "type": "in",
+        "anim_adjust_params": null,
+        "category_id": "",
+        "category_name": "In",
+        "duration": 500000,
+        "id": "7221443319530787330",
+        "material_type": "video",
+        "name": "Nếp gấp",
+        "panel": "video",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7221443319530787330/727e2d4e66fb0fd66cbd7cae910b5e68",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "7221443319530787330",
+        "source_platform": 1,
+        "start": 0,
+        "third_resource_id": "7221443319530787330"
+      },
+      {
+        "type": "in",
+        "anim_adjust_params": null,
+        "category_id": "",
+        "category_name": "In",
+        "duration": 500000,
+        "id": "7247032446242263553",
+        "material_type": "video",
+        "name": "Hình tròn",
+        "panel": "video",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7247032446242263553/53189ccb894b9a51373d010cb84682ca",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "7247032446242263553",
+        "source_platform": 1,
+        "start": 0,
+        "third_resource_id": "7247032446242263553"
+      },
+      {
+        "type": "in",
+        "anim_adjust_params": null,
+        "category_id": "",
+        "category_name": "In",
+        "duration": 500000,
+        "id": "7490496885338230069",
+        "material_type": "video",
+        "name": "Bật TV",
+        "panel": "video",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7490496885338230069/bf2c9112c7d16c1d9976d2c4f8e5b855",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "7490496885338230069",
+        "source_platform": 1,
+        "start": 0,
+        "third_resource_id": "7490496885338230069"
+      },
+      {
+        "type": "in",
+        "anim_adjust_params": null,
+        "category_id": "",
+        "category_name": "In",
+        "duration": 500000,
+        "id": "7519692247810477329",
+        "material_type": "video",
+        "name": "Chớp sáng vặn vẹo",
+        "panel": "video",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7519692247810477329/a204bcc795d4e61729f2a4f60b2c89ac",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "7519692247810477329",
+        "source_platform": 1,
+        "start": 0,
+        "third_resource_id": "7519692247810477329"
+      }
+    ],
+    "animationOut": [
+      {
+        "type": "out",
+        "anim_adjust_params": null,
+        "category_id": "",
+        "category_name": "Out",
+        "duration": 500000,
+        "id": "7294461821170225666",
+        "material_type": "video",
+        "name": "Hố đen",
+        "panel": "video",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7294461821170225666/18f0daae1bf0b7bb2fbdec2d4a3dbdcd",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "7294461821170225666",
+        "source_platform": 1,
+        "start": 4500000,
+        "third_resource_id": "7294461821170225666"
+      },
+      {
+        "type": "out",
+        "anim_adjust_params": null,
+        "category_id": "",
+        "category_name": "Out",
+        "duration": 500000,
+        "id": "7446716461738889745",
+        "material_type": "video",
+        "name": "Tia sáng diệu kỳ 2",
+        "panel": "video",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7446716461738889745/ff56bdebbd3863db982d845635b3c42e",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "7446716461738889745",
+        "source_platform": 1,
+        "start": 4500000,
+        "third_resource_id": "7446716461738889745"
+      }
+    ],
+    "animationCombo": [
+      {
+        "type": "group",
+        "anim_adjust_params": null,
+        "category_id": "",
+        "category_name": "Combo",
+        "duration": 5000000,
+        "id": "6779083172429697544",
+        "material_type": "video",
+        "name": "Thu phóng 2",
+        "panel": "video",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/6779083172429697544/60cdf52561e071069e0a3fdcb5b704c7",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "6779083172429697544",
+        "source_platform": 1,
+        "start": 0,
+        "third_resource_id": "6779083172429697544"
+      }
+    ],
+    "id": 3
+  },
+  {
+    "name": "transition",
+    "effect": [],
+    "transition": [
+      {
+        "name": "BLUR",
+        "effect_id": "7317281163750412801",
+        "is_overlap": false,
+        "duration": 500000,
+        "category_id": "",
+        "category_name": "",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7317281163750412801/aa2ce5c9b13a62881d04f9c23aa30678",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "7317281163750412801",
+        "source_platform": 1
+      },
+      {
+        "name": "Chói loà 1",
+        "effect_id": "6726707814028284423",
+        "is_overlap": false,
+        "duration": 500000,
+        "category_id": "",
+        "category_name": "",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/6726707814028284423/a3fd6266c293496fd9480884a93fb90e",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "6726707814028284423",
+        "source_platform": 1
+      },
+      {
+        "name": "BLUR Zoom ra",
+        "effect_id": "7298273321471185410",
+        "is_overlap": false,
+        "duration": 500000,
+        "category_id": "",
+        "category_name": "",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7298273321471185410/742e708ac73c3a335a41133684c488ed",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "7298273321471185410",
+        "source_platform": 1
+      },
+      {
+        "name": "Cháy góc",
+        "effect_id": "7494169851242630453",
+        "is_overlap": false,
+        "duration": 500000,
+        "category_id": "",
+        "category_name": "",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7494169851242630453/5d53edfae3f55ed91e9b581d76d06d14",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "7494169851242630453",
+        "source_platform": 1
+      },
+      {
+        "name": "Sóng cuộn",
+        "effect_id": "6858191497280360973",
+        "is_overlap": false,
+        "duration": 500000,
+        "category_id": "",
+        "category_name": "",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/6858191497280360973/cf9bac91349a227a6155eca9d94a8af8",
+        "platform": "all",
+        "request_id": "",
+        "resource_id": "6858191497280360973",
+        "source_platform": 1
+      }
+    ],
+    "animationIn": [],
+    "animationOut": [],
+    "animationCombo": [],
+    "id": 4
+  },
+  {
+    "name": "ee",
+    "effect": [
+      {
+        "name": "Bong bóng thu phóng",
+        "effect_id": "7399467609609080069",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399467609609080069/78b4842f3061f447864093db1352dc29"
+      },
+      {
+        "name": "HDR 4K",
+        "effect_id": "7399467795173477638",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399467795173477638/a3e3c15a34932caa71817181da4ade34"
+      },
+      {
+        "name": "Điểm siêu lớn",
+        "effect_id": "7395468542847618309",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7395468542847618309/8f525928d0c73912e59702928d728ef2"
+      },
+      {
+        "name": "Tiêu điểm",
+        "effect_id": "7399465915508739334",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399465915508739334/e63d8ad3b34d6c71e0656ae77313b458"
+      },
+      {
+        "name": "Lắc",
+        "effect_id": "7399470393884527877",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399470393884527877/d11532bfbfbd6f9af59026c2c42f2570"
+      },
+      {
+        "name": "Mất màu",
+        "effect_id": "7488764988757167421",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7488764988757167421/64a4a0a23261a275ef378a61af196e93"
+      },
+      {
+        "name": "Ngôi sao nhỏ",
+        "effect_id": "7399467222843919622",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399467222843919622/9f35060cd9e36abab8c5ebb80d8efbf6"
+      },
+      {
+        "name": "Loé",
+        "effect_id": "7399470564022291717",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399470564022291717/e92f5749fec01ea61ad9d6747d808f82"
+      },
+      {
+        "name": "Rung",
+        "effect_id": "7395474293095763206",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7395474293095763206/5fd07aa6f1051732b710181c578cc2ce"
+      },
+      {
+        "name": "Mờ",
+        "effect_id": "7399464929830423813",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399464929830423813/2db7bf49d9349e308ef0f46c39b14abf"
+      }
+    ],
+    "transition": [],
+    "animationIn": [],
+    "animationOut": [],
+    "animationCombo": [],
+    "id": 6
+  },
+  {
+    "name": "rg",
+    "effect": [
+      {
+        "name": "Bong bóng thu phóng",
+        "effect_id": "7399467609609080069",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399467609609080069/78b4842f3061f447864093db1352dc29"
+      },
+      {
+        "name": "HDR 4K",
+        "effect_id": "7399467795173477638",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399467795173477638/a3e3c15a34932caa71817181da4ade34"
+      },
+      {
+        "name": "Điểm siêu lớn",
+        "effect_id": "7395468542847618309",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7395468542847618309/8f525928d0c73912e59702928d728ef2"
+      },
+      {
+        "name": "Tiêu điểm",
+        "effect_id": "7399465915508739334",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399465915508739334/e63d8ad3b34d6c71e0656ae77313b458"
+      },
+      {
+        "name": "Lắc",
+        "effect_id": "7399470393884527877",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399470393884527877/d11532bfbfbd6f9af59026c2c42f2570"
+      },
+      {
+        "name": "Mất màu",
+        "effect_id": "7488764988757167421",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7488764988757167421/64a4a0a23261a275ef378a61af196e93"
+      },
+      {
+        "name": "Ngôi sao nhỏ",
+        "effect_id": "7399467222843919622",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399467222843919622/9f35060cd9e36abab8c5ebb80d8efbf6"
+      },
+      {
+        "name": "Loé",
+        "effect_id": "7399470564022291717",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399470564022291717/e92f5749fec01ea61ad9d6747d808f82"
+      },
+      {
+        "name": "Rung",
+        "effect_id": "7395474293095763206",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7395474293095763206/5fd07aa6f1051732b710181c578cc2ce"
+      },
+      {
+        "name": "Mờ",
+        "effect_id": "7399464929830423813",
+        "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7399464929830423813/2db7bf49d9349e308ef0f46c39b14abf"
+      }
+    ],
+    "transition": [],
+    "animationIn": [],
+    "animationOut": [],
+    "animationCombo": [],
+    "id": 7
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "transitions": [
+    {
+      "name": "Cut",
+      "effect_id": "",
+      "is_overlap": false,
+      "duration": 500000,
+      "category_id": "",
+      "category_name": "",
+      "path": "",
+      "platform": "all",
+      "request_id": "",
+      "resource_id": "",
+      "source_platform": 1
+    },
+    {
+      "name": "BLUR",
+      "effect_id": "7317281163750412801",
+      "is_overlap": false,
+      "duration": 500000,
+      "category_id": "",
+      "category_name": "",
+      "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7317281163750412801/aa2ce5c9b13a62881d04f9c23aa30678",
+      "platform": "all",
+      "request_id": "",
+      "resource_id": "7317281163750412801",
+      "source_platform": 1
+    },
+    {
+      "name": "Chói loà 1",
+      "effect_id": "6726707814028284423",
+      "is_overlap": false,
+      "duration": 500000,
+      "category_id": "",
+      "category_name": "",
+      "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/6726707814028284423/a3fd6266c293496fd9480884a93fb90e",
+      "platform": "all",
+      "request_id": "",
+      "resource_id": "6726707814028284423",
+      "source_platform": 1
+    },
+    {
+      "name": "BLUR Zoom ra",
+      "effect_id": "7298273321471185410",
+      "is_overlap": false,
+      "duration": 500000,
+      "category_id": "",
+      "category_name": "",
+      "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7298273321471185410/742e708ac73c3a335a41133684c488ed",
+      "platform": "all",
+      "request_id": "",
+      "resource_id": "7298273321471185410",
+      "source_platform": 1
+    },
+    {
+      "name": "Cháy góc",
+      "effect_id": "7494169851242630453",
+      "is_overlap": false,
+      "duration": 500000,
+      "category_id": "",
+      "category_name": "",
+      "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/7494169851242630453/5d53edfae3f55ed91e9b581d76d06d14",
+      "platform": "all",
+      "request_id": "",
+      "resource_id": "7494169851242630453",
+      "source_platform": 1
+    },
+    {
+      "name": "Sóng cuộn",
+      "effect_id": "6858191497280360973",
+      "is_overlap": false,
+      "duration": 500000,
+      "category_id": "",
+      "category_name": "",
+      "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/6858191497280360973/cf9bac91349a227a6155eca9d94a8af8",
+      "platform": "all",
+      "request_id": "",
+      "resource_id": "6858191497280360973",
+      "source_platform": 1
+    },
+    {
+      "name": "Tiếng vút",
+      "effect_id": "6724239584663704071",
+      "is_overlap": false,
+      "duration": 500000,
+      "category_id": "",
+      "category_name": "",
+      "path": "C:/Users/Admin/AppData/Local/CapCut/User Data/Cache/effect/6724239584663704071/06cc8d49c558d57e21207f68a6a7dbc0",
+      "platform": "all",
+      "request_id": "",
+      "resource_id": "6724239584663704071",
+      "source_platform": 1
+    }
+  ]
+}

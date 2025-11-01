@@ -1,0 +1,25 @@
+node_modules
+dist
+out
+.DS_Store
+.eslintcache
+*.log*
+sonar-project.properties
+# Environment variables (sensitive data)
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+*.env
+backend/.env
+backend/.env.*
+
+# Other sensitive files
+config/secrets.js
+config/secrets.json
+
+common/automation/img/*
+
+dist-release/
+dist-electron/
